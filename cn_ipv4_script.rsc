@@ -3359,6 +3359,7 @@
 :do { add address=220.154.16.0/22 list=CN } on-error={}
 :do { add address=220.154.64.0/20 list=CN } on-error={}
 :do { add address=220.154.80.0/22 list=CN } on-error={}
+:do { add address=220.154.84.0/23 list=CN } on-error={}
 :do { add address=220.160.0.0/12 list=CN } on-error={}
 :do { add address=220.176.0.0/14 list=CN } on-error={}
 :do { add address=220.180.0.0/16 list=CN } on-error={}
@@ -4080,7 +4081,6 @@
 :do { add address=5.10.138.0/23 list=CN } on-error={}
 :do { add address=5.10.140.0/24 list=CN } on-error={}
 :do { add address=5.10.143.0/24 list=CN } on-error={}
-:do { add address=50.114.243.0/24 list=CN } on-error={}
 :do { add address=52.130.0.0/15 list=CN } on-error={}
 :do { add address=52.80.0.0/15 list=CN } on-error={}
 :do { add address=52.82.0.0/17 list=CN } on-error={}
