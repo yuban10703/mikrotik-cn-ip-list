@@ -2664,7 +2664,7 @@
 :do { add address=203.107.28.0/22 list=CN } on-error={}
 :do { add address=203.107.32.0/19 list=CN } on-error={}
 :do { add address=203.107.6.0/24 list=CN } on-error={}
-:do { add address=203.107.70.0/24 list=CN } on-error={}
+:do { add address=203.107.70.0/23 list=CN } on-error={}
 :do { add address=203.107.72.0/21 list=CN } on-error={}
 :do { add address=203.107.80.0/21 list=CN } on-error={}
 :do { add address=203.107.96.0/23 list=CN } on-error={}
