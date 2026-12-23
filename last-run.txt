@@ -1,4 +1,4 @@
-Updated at: 2026-12-22T01:56:19Z
+Updated at: 2026-12-23T00:06:10Z
 Workflow: Generate CN IP List
-Run: https://github.com/yuban10703/mikrotik-cn-ip-list/actions/runs/50949177093
+Run: https://github.com/yuban10703/mikrotik-cn-ip-list/actions/runs/51204493664
 Source commit: 771932726c537d13456c48e78c743f951854708b
